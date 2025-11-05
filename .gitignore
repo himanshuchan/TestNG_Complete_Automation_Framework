@@ -1,0 +1,19 @@
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Maven
+target/
+!src/**/target/
+
+# TestNG output
+test-output/
+surefire-reports/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
