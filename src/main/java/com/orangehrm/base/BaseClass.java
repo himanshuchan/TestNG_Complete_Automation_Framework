@@ -32,7 +32,7 @@ public class BaseClass {
 		System.out.println("Setting up Webdriver for :"+ this.getClass().getSimpleName());
 		launchBrowser();
 		configureBrowser();
-		staticWait(2);
+		staticWait(5);
 
 		
 	}
